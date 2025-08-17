@@ -1,0 +1,3 @@
+function confirmOrder(productName, price) {
+  alert("Order Confirmed!\nProduct: " + productName + "\nPrice: $" + price + "\nThank you for shopping with Nick Shoes!");
+}

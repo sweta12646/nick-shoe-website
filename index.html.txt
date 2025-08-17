@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nick Shoes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="images/logo.png" alt="Nick Shoes Logo" class="logo">
+    <input type="text" placeholder="Search shoes..." class="search-bar">
+  </header>
+
+  <!-- Slider -->
+  <section class="slider">
+    <img src="images/shoe1.jpg" alt="Shoe 1">
+    <img src="images/shoe2.jpg" alt="Shoe 2">
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="product">
+      <img src="images/shoe1.jpg" alt="Shoe 1">
+      <h3>Running Shoes</h3>
+      <p>Price: $120</p>
+      <button onclick="confirmOrder('Running Shoes', 120)">Buy Now</button>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nick Shoes | Free Shipping | 30-Day Return | Contact Us</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
